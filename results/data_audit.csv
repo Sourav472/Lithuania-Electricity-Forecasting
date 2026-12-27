@@ -1,0 +1,16 @@
+attribute,value
+source_file,vartojimas-203.csv
+rows_original,29161
+duplicate_utc_rows_collapsed,3
+utc_start,2023-01-01 00:00:00+00:00
+utc_end,2026-04-30 00:00:00+00:00
+expected_hourly_rows,29161
+missing_hourly_timestamps_before_interpolation,4
+missing_after_interpolation,0
+mean_mw,1376.505
+std_mw,289.031
+min_mw,349.819
+max_mw,2673.888
+median_mw,1350.193
+timezone_used,UTC
+target_unit,MW
