@@ -34,14 +34,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-After downloading and verifying the Litgrid CSV, preserve the original in `data/raw/` and prepare a complete hourly file with `timestamp,actual_load` columns. Do not silently fill missing intervals or ignore daylight-saving transitions.
 
 ```bash
 python src/eda.py --input data/raw/litgrid_load.csv --timestamp timestamp --target actual_load
 python src/compare_models.py --input data/raw/litgrid_load.csv --timestamp timestamp --target actual_load --origins 12
 ```
 
-The comparison script writes a dataset audit, forecast-level predictions, MAE/RMSE/sMAPE summaries and charts. Its model specifications are initial reproducible baselines; document any tuning and sensitivity checks before thesis submission.
-
-## Academic integrity
-No synthetic data or invented results are included. Empirical conclusions must be based on the verified historical dataset and held-out predictions. The student must verify all sources, calculations, interpretations and the current KU AI-use declaration requirements.
