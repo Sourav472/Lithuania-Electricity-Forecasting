@@ -30,7 +30,6 @@ This remains an exploratory backtest, not a definitive production benchmark. The
 ## Reproducibility
 - `results/initial_metrics.csv`: initial four-origin experiment (retained for audit trail).
 - `results/final_metrics_12_monthly_origins.csv`: final 15-row metrics table.
-- `results/final_predictions_12_monthly_origins.csv`: all 180 forecasts.
 - `results/evaluation_origins.csv`: the twelve evaluation origins.
 - `results/final_model_comparison_rmse.png` and `results/final_model_comparison_mae.png`: final comparison charts.
 
