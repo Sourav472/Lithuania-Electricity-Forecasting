@@ -1,0 +1,16 @@
+horizon_hours,model,n,MAE_MW,RMSE_MW,sMAPE_pct
+1,SARIMA (1,0,0)(1,0,0,24),12,5.92,7.00,0.56
+1,ETS (daily additive seasonality),12,9.79,12.16,0.92
+1,Gradient Boosting,12,13.32,17.16,1.16
+1,Random Forest,12,16.05,22.39,1.39
+1,Seasonal Naive (168h),12,56.10,73.50,4.64
+24,Random Forest,12,17.82,22.51,1.62
+24,Gradient Boosting,12,17.56,23.44,1.66
+24,SARIMA (1,0,0)(1,0,0,24),12,80.20,97.53,7.11
+24,ETS (daily additive seasonality),12,66.62,100.57,5.78
+24,Seasonal Naive (168h),12,71.42,103.63,5.84
+168,Random Forest,12,15.45,18.11,1.40
+168,Gradient Boosting,12,20.16,22.59,1.80
+168,Seasonal Naive (168h),12,66.92,94.83,5.66
+168,ETS (daily additive seasonality),12,84.46,103.72,7.29
+168,SARIMA (1,0,0)(1,0,0,24),12,197.27,216.27,16.28
