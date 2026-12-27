@@ -35,7 +35,8 @@ Place a permitted CSV at `data/raw/litgrid_load.csv` with `timestamp` and `actua
 
 ```bash
 python src/eda.py --input data/raw/litgrid_load.csv --timestamp timestamp --target actual_load
-python src/benchmark.py --input data/raw/litgrid_load.csv --timestamp timestamp --target actual_load
+python src/compare_models.py --input data/raw/litgrid_load.csv --timestamp timestamp --target actual_load --origins 12
+
 ```
 
 The benchmark script is an initial scaffold, not the complete ETS/SARIMA and fixed multi-horizon experiment. Complete and validate the protocol before reporting thesis results. Keep chronological ordering, use common test origins, and report MAE/RMSE (MW) and sMAPE (%).
